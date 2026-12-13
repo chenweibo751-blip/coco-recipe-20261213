@@ -3,6 +3,7 @@
 
 Built only from the fragrance's public notes; an inspired-by blend with
 its own ratios, not the commercial formula, not for sale under that name.
+Drop counts keep it beginner-simple; citrus last over doubled musk.
 """
 import os
 from pathlib import Path
